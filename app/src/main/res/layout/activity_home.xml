@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.widget.ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="16dp"
+        android:spacing="20dp">
+
+        <!-- Title or Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Timetable Management"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="32dp"
+            android:textColor="@android:color/black"
+            android:layout_marginTop="24dp"/>
+
+        <!-- Add Timetable Button -->
+        <Button
+            android:id="@+id/btnAddTimetable"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Timetable"
+            android:textSize="18sp"
+            android:textColor="@android:color/white"
+            android:background="@color/button_blue"
+            android:layout_marginBottom="20dp"
+            android:padding="16dp"
+            android:elevation="4dp" />
+
+        <!-- View Timetable Button -->
+        <Button
+            android:id="@+id/btnViewTimetable"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="View Timetable"
+            android:textSize="18sp"
+            android:textColor="@android:color/white"
+            android:background="@color/button_green"
+            android:layout_marginBottom="20dp"
+            android:padding="16dp"
+            android:elevation="4dp" />
+
+        <!-- Update Timetable Button -->
+        <Button
+            android:id="@+id/btnUpdateTimetable1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Update Timetable"
+            android:textSize="18sp"
+            android:textColor="@android:color/white"
+            android:background="@color/button_orange"
+            android:layout_marginBottom="20dp"
+            android:padding="16dp"
+            android:elevation="4dp" />
+
+        <!-- Delete Timetable Button -->
+        <Button
+            android:id="@+id/btnDeleteTimetable1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Delete Timetable"
+            android:textSize="18sp"
+            android:textColor="@android:color/white"
+            android:background="@color/button_red"
+            android:layout_marginBottom="20dp"
+            android:padding="16dp"
+            android:elevation="4dp" />
+
+        <!-- Profile Button -->
+        <Button
+            android:id="@+id/btnProfile1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="View Profile"
+            android:textSize="18sp"
+            android:textColor="@android:color/white"
+            android:background="@color/button_purple"
+            android:layout_marginBottom="20dp"
+            android:padding="16dp"
+            android:elevation="4dp" />
+
+        <!-- Logout Button -->
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Logout"
+            android:textSize="18sp"
+            android:textColor="@android:color/white"
+            android:background="@color/button_dark_red"
+            android:layout_marginBottom="20dp"
+            android:padding="16dp"
+            android:elevation="4dp" />
+
+    </LinearLayout>
+
+</android.widget.ScrollView>

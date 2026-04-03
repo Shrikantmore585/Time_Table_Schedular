@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center">
+
+    <!-- Day Input Field -->
+    <EditText
+        android:id="@+id/edtDay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Day"
+        android:text="Monday"
+        android:layout_marginBottom="16dp"
+        android:padding="12dp"
+        android:textSize="16sp"
+        android:background="@drawable/edit_text_border"
+        android:importantForAccessibility="yes"
+        android:contentDescription="Day of the timetable" />
+
+    <!-- Subject Input Field -->
+    <EditText
+        android:id="@+id/edtSubject"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Subject"
+        android:text="Mathematics"
+        android:layout_marginBottom="16dp"
+        android:padding="12dp"
+        android:textSize="16sp"
+        android:background="@drawable/edit_text_border"
+        android:importantForAccessibility="yes"
+        android:contentDescription="Subject of the timetable" />
+
+    <!-- Time Input Field -->
+    <EditText
+        android:id="@+id/edtTime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Time"
+        android:text="10:00 AM"
+        android:layout_marginBottom="16dp"
+        android:padding="12dp"
+        android:textSize="16sp"
+        android:background="@drawable/edit_text_border"
+        android:importantForAccessibility="yes"
+        android:contentDescription="Time for the timetable" />
+
+    <!-- Remarks Input Field (Multiline) -->
+    <EditText
+        android:id="@+id/edtRemarks"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Remarks"
+        android:layout_marginBottom="16dp"
+        android:padding="12dp"
+        android:textSize="16sp"
+        android:background="@drawable/edit_text_border"
+        android:importantForAccessibility="yes"
+        android:contentDescription="Remarks for the timetable"
+        android:inputType="textMultiLine"
+        android:lines="4"
+        android:gravity="top|start"
+        android:scrollbars="vertical" />
+
+    <!-- Update Button -->
+    <Button
+        android:id="@+id/btnUpdate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Update"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="@color/colorPrimary"
+        android:textColor="@android:color/white"
+        android:importantForAccessibility="yes"
+        android:contentDescription="Update timetable entry"
+        android:enabled="false"
+        android:clickable="true"
+        android:focusable="true" />
+
+    <!-- Delete Button -->
+    <Button
+        android:id="@+id/btnDelete"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Delete"
+        android:backgroundTint="@android:color/holo_red_dark"
+        android:textColor="@android:color/white"
+        android:importantForAccessibility="yes"
+        android:contentDescription="Delete timetable entry"
+        android:enabled="false"
+        android:clickable="true"
+        android:focusable="true" />
+
+    <!-- Clear Button -->
+    <Button
+        android:id="@+id/btnClear"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Clear"
+        android:backgroundTint="@android:color/darker_gray"
+        android:textColor="@android:color/white"
+        android:clickable="true"
+        android:focusable="true" />
+
+</LinearLayout>

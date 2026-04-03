@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@android:color/white"
+    android:gravity="center"
+    tools:context=".ProfileActivity">
+
+    <!-- Profile Picture Container -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+    android:gravity="center"
+    android:layout_marginBottom="24dp">
+
+    <!-- Profile Picture (Clickable to Change) -->
+    <ImageView
+        android:id="@+id/imgProfilePic"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="Profile Picture"
+        android:src="@drawable/ic_profile_placeholder"
+        android:scaleType="centerCrop"
+        android:background="@drawable/circular_border"
+        android:clickable="true"
+        android:focusable="true"/>
+
+    <!-- Camera Icon to indicate profile picture change -->
+    <ImageView
+        android:id="@+id/imgChangeProfilePic"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_alignBottom="@id/imgProfilePic"
+        android:layout_alignEnd="@id/imgProfilePic"
+        android:src="@android:drawable/ic_menu_camera"
+        android:contentDescription="Change Profile Picture"
+        android:layout_marginBottom="8dp"
+        android:layout_marginEnd="8dp"
+        android:clickable="true"
+        android:focusable="true" />
+
+</RelativeLayout>
+
+    <!-- Profile Information -->
+<androidx.cardview.widget.CardView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+app:cardCornerRadius="16dp"
+app:cardElevation="8dp"
+android:layout_marginBottom="24dp">
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Username -->
+    <TextView
+        android:id="@+id/tvUsername"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Username: John Doe"
+        android:textSize="18sp"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="8dp"
+        android:textStyle="bold" />
+
+    <!-- Email Address -->
+    <TextView
+        android:id="@+id/tvEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Email: johndoe@gmail.com"
+        android:textSize="16sp"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="16dp"
+        android:textStyle="bold"/>
+
+</LinearLayout>
+</androidx.cardview.widget.CardView>
+
+    <!-- Buttons Container -->
+<LinearLayout
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:orientation="vertical"
+android:paddingBottom="16dp">
+
+<!-- Logout Button -->
+<Button
+    android:id="@+id/btnLogout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Logout"
+    android:textColor="@android:color/white"
+    android:background="@android:color/holo_red_dark"
+    android:drawableLeft="@android:drawable/ic_menu_revert"
+    android:drawablePadding="8dp"
+    android:padding="12dp"/>
+</LinearLayout>
+
+    </LinearLayout>

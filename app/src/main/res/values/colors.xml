@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Basic Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary Color Palette -->
+    <color name="colorPrimary">#6200EE</color> <!-- Purple -->
+    <color name="colorPrimaryDark">#3700B3</color> <!-- Dark Purple -->
+    <color name="colorAccent">#03DAC5</color> <!-- Teal -->
+
+    <!-- Error Colors -->
+    <color name="colorError">#B00020</color> <!-- Red -->
+
+    <!-- Background Colors -->
+    <color name="colorBackground">#FFFFFF</color> <!-- White -->
+    <color name="colorBackgroundLight">#F5F5F5</color> <!-- Light Gray Background -->
+
+    <!-- Custom Purple Shades -->
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="purple_200">#BB86FC</color>
+
+
+    <!-- Custom Teal Shades -->
+    <color name="teal_200">#03DAC5</color>
+
+    <!-- Text Colors -->
+    <color name="textColorWhite">#FFFFFFFF</color>
+    <color name="textColorBlack">#000000</color>
+    <color name="textColorGray">#757575</color>
+
+    <!-- Button Background Colors -->
+    <color name="buttonColorPrimary">#6200EE</color> <!-- Purple Button -->
+    <color name="buttonColorAccent">#03DAC5</color> <!-- Teal Button -->
+    <color name="buttonColorError">#B00020</color>
+    <!-- Red Button -->
+    <color name="green_light">#8BC34A</color> <!-- Custom Green -->
+    <color name="blue_light">#03A9F4</color> <!-- Custom Blue -->
+    <color name="orange_light">#FF9800</color> <!-- Custom Orange -->
+    <color name="red_light">#F44336</color> <!-- Custom Red -->
+    <color name="purple">#9C27B0</color> <!-- Custom Purple -->
+    <color name="red_dark">#D32F2F</color> <!-- Custom Red Dark -->
+    <color name="button_blue">#2196F3</color>
+    <color name="button_green">#4CAF50</color>
+    <color name="button_orange">#FF9800</color>
+    <color name="button_red">#F44336</color>
+    <color name="button_purple">#9C27B0</color>
+    <color name="button_dark_red">#D32F2F</color>
+
+
+        <color name="colorCardBackground">#FFFFFF</color>
+
+        <!-- Text Colors -->
+        <color name="colorTextPrimary">#212121</color>
+        <color name="colorTextSecondary">#757575</color>
+
+        <!-- Button Colors -->
+        <color name="colorButtonDelete">#D32F2F</color>
+        <color name="colorButtonCancel">#9E9E9E</color>
+
+        <!-- Border Colors -->
+        <color name="colorBorder">#E0E0E0</color>
+
+        <!-- Ripple Effect -->
+        <color name="colorRipple">#FFCCBC</color>
+
+        <!-- Success & Error Colors -->
+        <color name="colorSuccess">#4CAF50</color>
+
+</resources>
